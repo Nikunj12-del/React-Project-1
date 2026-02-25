@@ -13,7 +13,6 @@ function DonorCard({ donor, requestStatus, handleRequest, removeDonor }) {
         disabled={!donor.available || requestStatus[donor.id]}
         className={requestStatus[donor.id] ? "sent" : "request"}
         onClick={() => handleRequest(donor.id)}
-        
       >
         {requestStatus[donor.id] ? "Request Sent ✅" : "Request Help"}
       </button>
