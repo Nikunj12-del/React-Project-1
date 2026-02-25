@@ -1,0 +1,323 @@
+/* =========================
+   GLOBAL STYLES
+========================= */
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background: #f4f7fb;
+  padding: 20px;
+}
+
+.container {
+  max-width: 1200px;
+  margin: auto;
+}
+
+/* =========================
+   HEADER
+========================= */
+
+.header {
+  text-align: center;
+  color: #fff;
+  background: linear-gradient(90deg, #ff3c3c, #ff7373);
+  padding: 25px 0;
+  border-radius: 12px;
+  margin-bottom: 25px;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.15);
+}
+
+/* =========================
+   STATS SECTION
+========================= */
+
+.stats {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 15px;
+  margin-bottom: 25px;
+}
+
+.stat-card {
+  background: #fff;
+  padding: 18px;
+  border-radius: 12px;
+  text-align: center;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+  transition: all 0.3s ease;
+}
+
+.stat-card:hover {
+  transform: translateY(-5px) scale(1.03);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+
+.stat-card h3 {
+  font-size: 22px;
+  color: #ff3c3c;
+}
+
+.stat-card p {
+  font-size: 14px;
+  color: #555;
+  margin-top: 5px;
+}
+
+/* =========================
+   ADD DONOR FORM
+========================= */
+
+.form-section {
+  background: #fff;
+  padding: 22px;
+  border-radius: 12px;
+  margin-bottom: 25px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.08);
+}
+
+.form-section h3 {
+  margin-bottom: 15px;
+  color: #ff3c3c;
+}
+
+.form-section form {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  align-items: center;
+}
+
+.form-section input,
+.form-section select {
+  flex: 1;
+  min-width: 130px;
+  height: 42px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  padding: 0 12px;
+  font-size: 14px;
+}
+
+.form-section label {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.form-section button {
+  flex: 0 0 150px;
+  height: 42px;
+  background: #ff3c3c;
+  color: white;
+  font-weight: 600;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+
+.form-section button:hover {
+  background: #e63636;
+  transform: scale(1.05);
+  box-shadow: 0 6px 12px rgba(230, 54, 54, 0.5);
+}
+
+/* =========================
+   FILTER CONTROLS
+========================= */
+
+.controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  justify-content: center;
+  margin-bottom: 22px;
+}
+
+.controls select,
+.controls input {
+  flex: 1;
+  min-width: 150px;
+  height: 44px;
+  font-size: 15px;
+  padding: 0 12px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.controls select:focus,
+.controls input:focus {
+  border-color: #2563eb;
+  outline: none;
+  box-shadow: 0 0 6px #2563eb;
+}
+
+.controls button {
+  flex: 0 0 200px;
+  height: 44px;
+  font-size: 16px;
+  font-weight: 700;
+  background: #2563eb;
+  color: white;
+  border-radius: 8px;
+  cursor: pointer;
+  border: none;
+  transition: all 0.25s ease;
+}
+
+.controls button:hover {
+  background: #1d4ed8;
+  transform: scale(1.05);
+  box-shadow: 0 6px 12px rgba(29, 78, 216, 0.6);
+}
+
+/* =========================
+   DONOR CARDS
+========================= */
+
+.card-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 18px;
+}
+
+.card {
+  background: linear-gradient(135deg, #fff, #ffe6e6);
+  padding: 20px;
+  border-radius: 15px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+  transition: all 0.25s ease;
+}
+
+.card:hover {
+  transform: translateY(-8px) scale(1.05);
+  box-shadow: 0 16px 32px rgba(0, 0, 0, 0.18);
+}
+
+.card h3 {
+  color: #ff3c3c;
+  margin-bottom: 8px;
+  font-size: 18px;
+}
+
+.card p {
+  margin-bottom: 5px;
+  font-size: 14px;
+}
+
+.available {
+  color: green;
+  font-weight: 600;
+}
+
+.not-available {
+  color: red;
+  font-weight: 600;
+}
+
+.card button {
+  width: 100%;
+  height: 38px;
+  border: none;
+  border-radius: 8px;
+  margin-top: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+
+.request {
+  background: #ff3c3c;
+  color: white;
+}
+
+.request:hover {
+  background: #e63636;
+  transform: scale(1.05);
+}
+
+.sent {
+  background: #16a34a;
+  color: white;
+}
+
+.sent:hover {
+  background: #13853d;
+  transform: scale(1.05);
+}
+
+.remove {
+  background: #9ca3af;
+  color: white;
+}
+
+.remove:hover {
+  background: #6b7280;
+  transform: scale(1.05);
+}
+
+/* =========================
+   SPINNER
+========================= */
+
+.spinner {
+  margin: 40px auto;
+  border: 5px solid #e5e7eb;
+  border-top: 5px solid #ff3c3c;
+  border-radius: 50%;
+  width: 50px;
+  height: 50px;
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  100% {
+    transform: rotate(360deg);
+  }
+}
+
+/* =========================
+   TOAST
+========================= */
+
+.toast-container {
+  position: fixed;
+  top: 20px;
+  right: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  z-index: 1000;
+}
+
+.toast {
+  background: #ff3c3c;
+  color: white;
+  padding: 10px 15px;
+  border-radius: 6px;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.2);
+  opacity: 0.95;
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media (max-width: 600px) {
+  .form-section form,
+  .controls {
+    flex-direction: column;
+  }
+
+  .form-section button,
+  .controls button {
+    width: 100%;
+  }
+}
